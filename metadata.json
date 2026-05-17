@@ -1,0 +1,8 @@
+{
+  "name": "InsightAI Business Analyst",
+  "description": "A powerful business intelligence engine that turns raw data into actionable insights, trend analysis, top performer detection, and executive reports using custom backend processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

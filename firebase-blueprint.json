@@ -1,0 +1,26 @@
+{
+  "entities": {
+    "datasets": {
+      "title": "Dataset",
+      "description": "User uploaded business datasets",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "The owner of the dataset" },
+        "name": { "type": "string", "description": "Original file name" },
+        "size": { "type": "number", "description": "File size in bytes" },
+        "headers": { "type": "array", "description": "Column headers" },
+        "schema": { "type": "array", "description": "Detected column types" },
+        "data": { "type": "array", "description": "The actual row data (limited for performance)" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "name", "data", "createdAt"]
+    }
+  },
+  "firestore": {
+    "users/{userId}/datasets/{datasetId}": {
+      "schema": "datasets",
+      "description": "Storage for user datasets"
+    }
+  }
+}

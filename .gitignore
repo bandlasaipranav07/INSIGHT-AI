@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Temporary & Portable Git files
+mingit/
+sync_repo.ps1
+find_git.ps1
+download_git.ps1
+temp_extracted/
+repo.zip
