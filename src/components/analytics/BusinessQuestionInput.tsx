@@ -204,8 +204,8 @@ export function BusinessQuestionInput() {
                   <div className="flex items-center gap-2 text-[10px] font-bold uppercase tracking-widest text-muted-foreground mb-6 hover:text-primary transition-colors cursor-default">
                     <span>+</span> DATA VISUALIZATION
                   </div>
-                  <div className="h-[350px] w-full bg-transparent">
-                    <AnalysisChart result={result} key={result?.intent} />
+                  <div className="h-[350px] w-full bg-transparent" key={result?.intent}>
+                    <AnalysisChart result={result} />
                   </div>
                 </div>
               </CardContent>
@@ -274,7 +274,7 @@ function AnalysisChart({ result }: { result: any }) {
   if (intent === "trend") {
     return (
       <ResponsiveContainer width="100%" height="100%">
-        <AreaChart data={data} margin={{ top: 10, right: 10, left: -20, bottom: 20 }} key={intent}>
+        <AreaChart data={data} margin={{ top: 10, right: 10, left: -20, bottom: 20 }}>
           <defs>
             <linearGradient id="queryGrad" x1="0" y1="0" x2="0" y2="1">
               <stop offset="5%" stopColor="#3b82f6" stopOpacity={0.3}/>
